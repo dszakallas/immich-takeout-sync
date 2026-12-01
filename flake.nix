@@ -22,7 +22,7 @@
           version = "latest";
           src = pkgs.lib.cleanSource ./.;
 
-          vendorHash = "sha256-iF3380unoe8rpuztYhYpKtT/PjrLih7OgkoUCmEni4k=";
+          vendorHash = "sha256-FjCwpiX+GsmpI5GquuVGDqC9qu3vwPGzhwUAvXQjk84=";
 
           ldflags = [
             "-s"
