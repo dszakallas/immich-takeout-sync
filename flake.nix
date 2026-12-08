@@ -23,7 +23,7 @@
           src = pkgs.lib.cleanSource ./.;
 
           # +generated nix-hash .#immich-takeout-sync.goModules
-          vendorHash = "sha256-VWn4rK4jTpACzpffEWP8qWW1Rb5N4adv97A3xgnH7dI=";
+          vendorHash = "sha256-/57H71xfZ2SzE2tc9GNkTKH4YwuybZPxpbH+Gk54e6Q=";
 
           ldflags = [
             "-s"
