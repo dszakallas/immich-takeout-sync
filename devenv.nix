@@ -8,7 +8,7 @@
     pkgs.immich-go
     pkgs.curl
     pkgs.jq
-    pkgs.nix-update
+    inputs.bikeshed.packages.${pkgs.stdenv.system}.bikeshed-generate-line
   ];
 
   scripts.immich-takeout-sync.exec = ''
@@ -18,7 +18,7 @@
     exec immich-takeout-sync "$@"
   '';
   scripts.update-vendor-hash.exec = ''
-    exec nix-update --flake --version=skip immich-takeout-sync "$@"
+    exec generate-line --fix "$DEVENV_ROOT/flake.nix" "$@"
   '';
 
   pre-commit.hooks = {
@@ -28,7 +28,7 @@
     update-vendor-hash = {
       enable = true;
       name = "update-vendor-hash";
-      entry = "${pkgs.nix-update}/bin/nix-update --flake --version=skip immich-takeout-sync";
+      entry = "generate-line --fix flake.nix";
       files = "go\\.(mod|sum)$";
       pass_filenames = false;
     };

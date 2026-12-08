@@ -22,6 +22,7 @@
           version = "latest";
           src = pkgs.lib.cleanSource ./.;
 
+          # +generated nix-hash .#immich-takeout-sync.goModules
           vendorHash = "sha256-iF3380unoe8rpuztYhYpKtT/PjrLih7OgkoUCmEni4k=";
 
           ldflags = [
