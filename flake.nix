@@ -24,7 +24,7 @@
 
 
           # +generated nix-hash .#immich-takeout-sync.goModules
-          vendorHash = "sha256-VWn4rK4jTpACzpffEWP8qWW1Rb5N4adv97A3xgnH7dI=";
+          vendorHash = "sha256-2HEw/H8f2f5l/7PFcwTMb9df5jghp/Y2PpqEiqac5oQ=";
 
           ldflags = [
             "-s"
