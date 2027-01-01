@@ -44,7 +44,7 @@ jobs:
             impure-env = NIX_DSZAKALLAS_GITHUB_PRIVATE_USERNAME=dszakallas NIX_DSZAKALLAS_GITHUB_PRIVATE_PASSWORD=${{ secrets.WORKFLOW_TOKEN }}
 
       - name: Setup Cachix
-        uses: cachix/cachix-action@v17
+        uses: cachix/cachix-action@v18
         with:
           name: devenv
 
